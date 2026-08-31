@@ -1,0 +1,10 @@
+{
+  "description": "Enables students to conveniently order food and reserve meals from their school canteen via mobile, streamlining service and reducing wait times.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

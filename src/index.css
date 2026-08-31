@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Nunito', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --color-brand:        #0027A8;
+  --color-brand-mid:    #1D4ED8;
+  --color-brand-light:  #EEF2FF;
+  --color-brand-dark:   #00156E;
+
+  --color-gold:         #F59E0B;
+  --color-gold-mid:     #EAB308;
+  --color-gold-light:   #FEF3C7;
+  --color-gold-dark:    #B45309;
+
+  --color-azure:        #0284C7;
+  --color-azure-light:  #E0F2FE;
+  --color-azure-dark:   #0369A1;
+
+  --color-green:        #16A34A;
+  --color-green-mid:    #15803D;
+  --color-green-light:  #DCFCE7;
+  --color-green-dark:   #14532D;
+
+  --color-red:          #EF4444;
+  --color-red-light:    #FEE2E2;
+
+  --color-amber:        #F59E0B;
+  --color-amber-light:  #FEF3C7;
+
+  --color-surface:      #FFFFFF;
+  --color-bg:           #F8FAFC;
+  --color-card:         #FFFFFF;
+  --color-text:         #0F172A;
+  --color-text-sub:     #334155;
+  --color-muted:        #64748B;
+  --color-border:       #E2E8F0;
+  --color-input-bg:     #F1F5F9;
+}
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background: #090D16;
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+* { box-sizing: border-box; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+/* Pulse animation for queue live tracker */
+@keyframes livePulse {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.animate-live-pulse {
+  animation: livePulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-dark {
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
